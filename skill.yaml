@@ -1,0 +1,13 @@
+name: clickup
+version: 1.0.0
+description: Create and manage ClickUp tasks from your agents
+author: Harness
+config:
+  - key: CLICKUP_API_KEY
+    description: "ClickUp API key (from app.clickup.com/settings/integrations)"
+    required: true
+    secret: true
+  - key: CLICKUP_WORKSPACE_ID
+    description: "ClickUp Workspace ID (found in your workspace URL)"
+    required: true
+    secret: false
